@@ -1,0 +1,16 @@
+; DNS records for the example publisher, in zone-file form. Every value here is a placeholder.
+;
+; 1. Domain verification (https://docs.crawlclick.com/publishers/verify-domain/).
+;    The console shows the challenge once: 64 hexadecimal characters. Replace <challenge>.
+_crawlclick.www.fieldnotes.example.  300  IN  TXT  "crawlclick-site-verification=<challenge>"
+
+; 2. Origin hostname. The proxy fetches pages from here, so it must be an HTTPS subdomain of the
+;    public host (it ends in ".www.fieldnotes.example"), resolve only to public addresses, and
+;    present a publicly trusted certificate. It must not route back through CrawlClick.
+origin.www.fieldnotes.example.  300  IN  A  192.0.2.10   ; documentation address; use your server's
+
+; 3. Public host. After verification, CrawlClick support gives you a CNAME target and attaches the
+;    hostname to the CrawlClick-run Worker. Replace <cname-target-from-support>.
+;    Point the host at it, wait for the managed certificate to become active, then run the
+;    integration check.
+www.fieldnotes.example.  300  IN  CNAME  <cname-target-from-support>.

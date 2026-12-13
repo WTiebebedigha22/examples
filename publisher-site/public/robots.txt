@@ -1,0 +1,10 @@
+# Field Notes Weekly welcomes search engines and AI crawlers.
+# CrawlClick does not change this file's rules: a crawler you disallow here is one you have
+# asked not to read the site, whichever path its requests take.
+# Crawler identities (user-agent tokens, IP ranges, signatures) are listed in the open registry:
+# https://docs.crawlclick.com/crawlers.json
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.fieldnotes.example/sitemap.xml

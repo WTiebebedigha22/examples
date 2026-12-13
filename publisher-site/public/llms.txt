@@ -1,0 +1,12 @@
+# Field Notes Weekly
+
+> Short, tested notes on growing vegetables in small gardens. Each article answers one question, opens with a one-paragraph answer, then explains why and what we would do differently.
+
+## Articles
+
+- [How do I build a raised bed on heavy clay?](https://www.fieldnotes.example/articles/raised-beds-in-clay-soil): loosen the clay, 60/40 topsoil and compost, no gravel layer.
+- [How do I save seed from my own tomatoes?](https://www.fieldnotes.example/articles/saving-tomato-seed): ferment, rinse, dry on a plate, label and store.
+
+## About
+
+- [About Field Notes Weekly](https://www.fieldnotes.example/about): who writes the notes and how the site is funded.

@@ -1,0 +1,16 @@
+{
+  "name": "crawlclick-example-advertiser-landing",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A landing page that keeps cc_click and reports CrawlClick Earn conversions from the server.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "dependencies": {
+    "@crawlclick/sdk": "github:crawlclick/crawlclick-js"
+  }
+}

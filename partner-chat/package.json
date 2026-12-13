@@ -1,0 +1,17 @@
+{
+  "name": "crawlclick-example-partner-chat",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A chat answer endpoint that shows a disclosed CrawlClick placement and confirms it with a signed receipt; also the backend for the CrawlClick mobile SDKs.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "keygen": "node scripts/keygen.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "dependencies": {
+    "@crawlclick/sdk": "github:crawlclick/crawlclick-js"
+  }
+}
