@@ -1,0 +1,4 @@
+203.0.113.10 - - [15/Dec/2026:10:00:00 +0000] "GET /robots.txt HTTP/1.1" 200 123 "-" "ExampleBot/1.0"
+198.51.100.8 - - [15/Dec/2026:10:01:00 +0000] "GET / HTTP/1.1" 200 456 "-" "ExampleBot/1.0"
+192.0.2.5 - - [15/Dec/2026:10:02:00 +0000] "GET / HTTP/1.1" 200 456 "-" "UnknownBrowser/1.0"
+not a combined log line
