@@ -9,6 +9,7 @@ without a network.
 | [`publisher-site/`](publisher-site/) | Publishers. **The example site**: a small static publisher site set up for the CrawlClick edge, with an onboarding walkthrough, a TXT-record check and a script that reproduces the console's integration check. No dependencies. | Live (invite-only pilot) |
 | [`advertiser-landing/`](advertiser-landing/) | Advertisers on the CrawlClick Earn channel. A landing page that keeps `cc_click` and reports the conversion from the server. | Coming |
 | [`partner-chat/`](partner-chat/) | Chat apps, agent search APIs and data APIs. Shows a disclosed placement under an answer and confirms it with a signed receipt. Also **the backend for mobile apps** using the CrawlClick iOS, Android and Flutter SDKs. | Coming |
+| [`log-audit/`](log-audit/) | Site owners and operators. Audits nginx/Apache combined access logs to count AI crawler claims verified by published IP ranges, refuted by those ranges, or lacking evidence. | Live |
 
 "Coming" means the surface is built and tested but not yet open: the examples run against local
 stand-ins that answer the documented shapes, and will run against CrawlClick unchanged when the
@@ -19,6 +20,7 @@ surface opens. The current status of each surface is on
 cd publisher-site && npm test
 cd advertiser-landing && npm install && npm test
 cd partner-chat && npm install && npm test
+cd log-audit && npm install && npm test
 ```
 
 Node 22 or later.
